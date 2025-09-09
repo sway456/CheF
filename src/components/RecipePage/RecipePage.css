@@ -1,0 +1,54 @@
+.recipe {
+  text-align: center;
+  padding: 50px;
+}
+
+.recipe img {
+  width: 230px;
+  height: auto;
+  border-radius: 24px;
+  margin-bottom: 25px;
+}
+
+.recipe-content {
+  text-align: left;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.recipe-content h2 {
+  color: #333;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.ingredients-list {
+  
+  padding: 21px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.ingredients-list li {
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-size: 17px;
+}
+
+.instructions-list {
+  padding-left: 20px;
+}
+
+.instructions-list li {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+.recipe p {
+  font-size: 18.5px;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: auto;
+}

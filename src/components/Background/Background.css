@@ -1,0 +1,50 @@
+@keyframes pulse {
+  0%   { transform: scale(1); opacity: 0.3; }
+  50%  { transform: scale(1.1); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 0.3; }
+}
+
+.background {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: linear-gradient(135deg, #a2d4fa 0%, #3762c2 100%);
+	z-index: -1;
+	overflow: hidden;
+}
+
+
+.circle {
+	position: absolute;
+	border-radius: 50%;
+	opacity: 0.3;
+}
+
+.circle1 {
+	width: 400px;
+	height: 400px;
+	background: #fff;
+	top: -100px;
+	left: -100px;
+	animation: pulse 3.5s ease-in-out infinite;
+}
+
+.circle2 {
+	width: 300px;
+	height: 300px;
+	background: #7ec8e3;
+	bottom: 50px;
+	right: 80px;
+	animation: pulse 3.5s ease-in-out infinite;
+}
+
+.circle3 {
+	width: 200px;
+	height: 200px;
+	background: #3762c2;
+	top: 60vh;
+	left: 60vw;
+	animation: pulse 3.5s ease-in-out infinite;
+}
